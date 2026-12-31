@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">Quiet Android apps for music and tablets.</h3>
+<h3 align="center">Quiet Android apps.</h3>
 
 <p align="center">Your data stays with you.</p>
 
